@@ -1,0 +1,14 @@
+# Object files
+*.o
+*.d
+
+# Executables
+/market
+/testorder
+/testorderbook
+/testevent
+/testreplayengine
+
+# macOS
+.DS_Store
+*.dSYM/
